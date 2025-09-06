@@ -1,0 +1,28 @@
+[general]
+name=Meter
+author=wsk170
+email=wsk170@gmail.com
+version=1.0.0
+
+icon=images/icon.svg
+description=measure distance and azimuth
+about=show real-time measurements in map canvas.
+category=Plugins
+tags=distance, azimuth, canvas
+
+supportsQt6=True
+qgisMinimumVersion=3.34
+qgisMaximumVersion=4.99
+
+server=False
+deprecated=False
+experimental=False
+hasProcessingProvider=False
+
+tracker=https://github.com/wsk170/meter/issues
+repository=https://github.com/wsk170/meter
+homepage=https://github.com/wsk170/meter
+
+changelog=
+  v1.0.0 2025/9/6:
+    Initial release
